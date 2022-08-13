@@ -102,11 +102,11 @@ Currently **Bahaasoft Audio Player** plugin has the following functions/methods:
 	<br>
 
 - **``NextTrack();``**
-	- This function Forces **Bahaasoft Audio Player** to run the next audio track from the option `tracksFiles`.
+	- This function Forces **Bahaasoft Audio Player** to play the next audio track set in the option `tracksFiles` array.
 	<br>
 
 - **``PreviousTrack();``**
-	- This function Forces **Bahaasoft Audio Player** to run the previous audio track from the option `tracksFiles`.
+	- This function Forces **Bahaasoft Audio Player** to play the previous audio track set in the option `tracksFiles` array.
 	<br>
 - **``Pause();``**
 	- This function pauses the current audio track, this is more functional when the `mode` option is set to `'files'`.
