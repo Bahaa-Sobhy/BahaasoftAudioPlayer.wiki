@@ -65,7 +65,7 @@ After linking the required `css` and `js` files of **`Bahaasoft Audio Player`** 
 	```
 	<br>
 
-	### There are alot of **``Settings``** a developer can use, that can help decrease the time and efforts.<br>
+	### There are a lot of **``Settings``** a developer can use, that can help decrease the time and efforts.<br>
 <br><br>
 ---
 
