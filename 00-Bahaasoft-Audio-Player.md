@@ -65,7 +65,7 @@
 
 **Contents:**<br>
   Main  |
-  [Installation]()  |
+  [Installation](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/01-Installation)  |
   [Usage]()  |
   [Settings]()  |
   [Functions]()
