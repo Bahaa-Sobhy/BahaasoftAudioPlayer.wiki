@@ -1,10 +1,8 @@
-## Usage
-
 >
 > ## <br>[Click here](http://Bahaasoft.Bahaa-Sobhy.com/plugins/javascript/Bahaasoft_audio_player/) to see a live demo.<br><br>
 >
 
-After linking the required `css` and `js` files of **`Bahaasoft Audio Player`** plugin as described above, you should now be ready to use the plugin as described in the following steps:
+After linking the required `css` and `js` files of **`Bahaasoft Audio Player`** plugin as described in [Installation section](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/01-Installation), you should now be ready to use the plugin as described in the following steps:
 <br>
 <br>
 
@@ -65,7 +63,7 @@ After linking the required `css` and `js` files of **`Bahaasoft Audio Player`** 
 	```
 	<br>
 
-	### There are alot of **``Settings``** you can use, that can help you decrease the time and efforts.<br><br><br>
+	### There are alot of **``Settings``** a developer can use, that can help decrease the time and efforts.<br>
 <br><br>
 ---
 
