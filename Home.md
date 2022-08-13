@@ -9,9 +9,6 @@
 <br>
 **Bahaasoft Audio Player** is totally **FREE** to use.
 <br>
-<br>
-![Bahaasoft Audio Player](https://Bahaasoft.Bahaa-Sobhy.com/plugins/javascript/Bahaasoft_audio_player/imgs/Bahaasoft_audio_player_1200_x_835px.png)
-<br>
 
 
 # Contents
