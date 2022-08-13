@@ -113,7 +113,7 @@ After linking the required `css` and `js` files of **`Bahaasoft Audio Player`** 
 ---
 
 **Contents:**<br>
-  [Main](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/00.-Bahaasoft-Audio-Player)  |
+  [Main](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/00-Bahaasoft-Audio-Player)  |
   Installation  |
   [Usage]()  |
   [Settings]()  |
