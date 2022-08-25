@@ -27,21 +27,21 @@
 	- `WAV` [ADPCM (Adaptive Differential Pulse Code Modulation), GSM 06.10, LPCM (Linear Pulse Code Modulation), MPEG-1 Audio Layer III (MP3), µ-Law (u-Law)].
 	- `WebM` [Opus, Vorbis].
 
-- **Bahaasoft Audio Player** is a pure JavaScript plugin, developers don't need to learn any extra libraries to use it, *it requires you to only be aware of the basics of JavaScript*. [See how to setup **Bahaasoft Audio Player**](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/02.-Installing-Bahaasoft-Audio-Player-JavaScript-plugin).
+- **Bahaasoft Audio Player** is a pure JavaScript plugin, developers don't need to learn any extra libraries to use it, *it requires you to only be aware of the basics of JavaScript*. [See how to setup](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/How-to-install-Bahaasoft-Audio-Player-plugin) and [how to use](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/How-to-use-Bahaasoft-Audio-Player-plugin) **Bahaasoft Audio Player**.
 
-- **Bahaasoft Audio Player** is flexible and customizable, with dozen of settings, you can define the behavior and shape of it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/04.-Settings).
+- **Bahaasoft Audio Player** is flexible and customizable, with dozen of settings, you can define the behavior and shape of it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/Settings).
 
-- **Bahaasoft Audio Player** comes with a lot of functions that ease developers efforts and save their times. [See functions list](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/05.-Functions-(Methods)).
+- **Bahaasoft Audio Player** comes with a lot of functions that ease developers efforts and save their times. [See functions list](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/Function-(Methods)).
 
 - **Bahaasoft Audio Player** offers a decent interface style, that makes you give up the integrated/built-in audio elements that differ from browser to another.
 
-- **Bahaasoft Audio Player** helps you to go into Dark-Mode easily, as it comes with special settings to set the dark-mode option as well as a dark-mode switch button that makes things smooth and easy, furthermore, it saves the latest mode the user switched to while using it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/04.-Settings).
+- **Bahaasoft Audio Player** helps you to go into Dark-Mode easily, as it comes with special settings to set the dark-mode option as well as a dark-mode switch button that makes things smooth and easy, furthermore, it saves the latest mode the user switched to while using it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/Settings).
 
-- **Bahaasoft Audio Player** can display Audio Visualizer of the played audio file/stream whenever it's possible, you just need to enable or disable it in the settings while initializing it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/04.-Settings).
+- **Bahaasoft Audio Player** can display Audio Visualizer of the played audio file/stream whenever it's possible, you just need to enable or disable it in the settings while initializing it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/Settings).
 
-- **Bahaasoft Audio Player** cares for mobile users as well, it's responsive, and can be set to automatically disable the Audio Visualizer when working on mobile devices,  in order to save resources and frame rate aside with decreasing battery usage especially when the user is running his device in "Power Saving Mode", don't forget to set this in the settings while initializing it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/04.-Settings).
+- **Bahaasoft Audio Player** cares for mobile users as well, it's responsive, and can be set to automatically disable the Audio Visualizer when working on mobile devices,  in order to save resources and frame rate aside with decreasing battery usage especially when the user is running his device in "Power Saving Mode", don't forget to set this in the settings while initializing it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/Settings).
 
-- **Bahaasoft Audio Player** remembers the latest sound level the user set it to, for next time loading your page, the player will adjust the sound volume to the latest level made by the use. you need to enable/disable this option while initializing it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/04.-Settings).
+- **Bahaasoft Audio Player** remembers the latest sound level the user set it to, for next time loading your page, the player will adjust the sound volume to the latest level made by the use. you need to enable/disable this option while initializing it. [See settings table](https://github.com/Bahaa-Sobhy/BahaasoftAudioPlayer/wiki/Settings).
 - **Bahaasoft Audio Player** displays a "Live" status whenever set to `'live'` mode, this gives your users hint of what's being played. Aside of that, you can customize this indicator, in case you need to add a custom word instead of "LIVE", this is useful in case of the need to translate this indicator word for your audience.
 
 - **Bahaasoft Audio Player** can display information of the audio being played, in both `'live'` and `'files'` mode, these information includes the title of the audio, cover image of it, duration of the audio file and the current playing time of the audio, with a slider that make it easy for the listeners to seek forward and backward whenever they want to skip or repeat part of the audio file being played.
